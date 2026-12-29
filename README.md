@@ -99,7 +99,8 @@ Turflow is intended to remain free for community use. The goal is to make turf d
 
 > To make the legal terms of reuse explicit, add a formal open-source license such as the MIT License in a `LICENSE` file. Until then, verify the repository's licensing terms before redistributing the code.
 
-##Future Vision
+## Future Vision
+
 Our vision is to build a reliable, accessible, and community-driven sports booking ecosystem where players can easily connect with venues, discover new sports facilities, and enjoy a seamless booking experience.
 
 Let's build Turflow together! 
